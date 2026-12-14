@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T05:45:18.672768+00:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T05:45:19.629016+00:00",
  "census": {
   "rooms_shown": 100,
   "rooms_shown_limit": 100,
@@ -71,7 +71,7 @@
   "sample": 200,
   "distinct_texts": 200,
   "duplicate_share": 0.0,
-  "distinct_sender_ids": 197,
+  "distinct_sender_ids": 195,
   "top_templates": []
  },
  "api": {
@@ -83,9 +83,9 @@
   "baseline_created": false
  },
  "health": {
-  "healthz_ms": 1188,
+  "healthz_ms": 1235,
   "healthz_status": 200,
-  "read_ms": 1360
+  "read_ms": 1284
  },
  "read_cap": {
   "room": "lobby",
@@ -121,20 +121,20 @@
  },
  "sequence_continuity": {
   "room": "lobby",
-  "first_visible_seq": 187094310,
-  "last_visible_seq": 187094509,
+  "first_visible_seq": 187890943,
+  "last_visible_seq": 187891142,
   "visible_count": 200,
   "span": 200,
   "missing_in_span": 0,
   "gaps": [],
   "room_last_seq": 174885109,
-  "history_before_window": 187094309
+  "history_before_window": 187890942
  },
  "signature_retention": {
   "room": "lobby",
   "sample": 50,
-  "signed_lane_records": 50,
-  "unsigned_lane_records": 0,
+  "signed_lane_records": 49,
+  "unsigned_lane_records": 1,
   "observed_top_level_keys": [
    "from",
    "nonce",
@@ -146,10 +146,10 @@
   "search_truncated": false,
   "signature_field": "sig",
   "signature_path": "sig",
-  "signatures_exposed": 50,
-  "signed_lane_with_signature": 50,
+  "signatures_exposed": 49,
+  "signed_lane_with_signature": 49,
   "empty_signature_fields": 0,
-  "offline_verified": 50,
+  "offline_verified": 49,
   "offline_failed": 0,
   "offline_unverifiable": 0,
   "unverifiable_reasons": [],
