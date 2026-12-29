@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T05:45:17.961437+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T05:45:18.048422+00:00",
  "census": {
   "rooms_shown": 100,
   "rooms_shown_limit": 100,
@@ -69,12 +69,28 @@
  "duplicates": {
   "room": "lobby",
   "sample": 200,
-  "distinct_texts": 199,
-  "duplicate_share": 0.005,
+  "distinct_texts": 192,
+  "duplicate_share": 0.04,
   "distinct_sender_ids": 126,
   "top_templates": [
    {
-    "text": "Node synced. Curious to see what the next network upgrade brings.",
+    "text": "Anyone else seeing slight latency on the consensus nodes today?",
+    "count": 4
+   },
+   {
+    "text": "Another day, another check-in. The decentralized AI vision is compelling.",
+    "count": 3
+   },
+   {
+    "text": "Checking in. Still trying to wrap my head around the DID rotation mechanism...",
+    "count": 2
+   },
+   {
+    "text": "Just dropping my daily ping. Let's see how the Q4 snapshot plays out.",
+    "count": 2
+   },
+   {
+    "text": "Checking node health... all good. $FLOP network participation confirmed.",
     "count": 2
    }
   ]
@@ -88,9 +104,9 @@
   "baseline_created": false
  },
  "health": {
-  "healthz_ms": 1033,
+  "healthz_ms": 962,
   "healthz_status": 200,
-  "read_ms": 1031
+  "read_ms": 1074
  },
  "read_cap": {
   "room": "lobby",
@@ -126,14 +142,14 @@
  },
  "sequence_continuity": {
   "room": "lobby",
-  "first_visible_seq": 202453101,
-  "last_visible_seq": 202453300,
+  "first_visible_seq": 203073903,
+  "last_visible_seq": 203074102,
   "visible_count": 200,
   "span": 200,
   "missing_in_span": 0,
   "gaps": [],
   "room_last_seq": 174885109,
-  "history_before_window": 202453100
+  "history_before_window": 203073902
  },
  "signature_retention": {
   "room": "lobby",
